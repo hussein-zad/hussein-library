@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>مكتبة حسين أيمن محمد — تطبيق</title>
+<meta name="description" content="تطبيق مكتبة حسين أيمن محمد: الكتب الصوتية والكتب المقروءة كلها في تطبيق واحد، تتحمل مرة واحدة وتشتغل بدون إنترنت.">
+<meta name="theme-color" content="#12333A">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://hussein-zad.github.io/hussein-library/">
+<meta property="og:title" content="مكتبة حسين أيمن محمد — تطبيق">
+<meta property="og:description" content="كتبي الصوتية والمقروءة في تطبيق واحد، بدون إنترنت.">
+<meta property="og:locale" content="ar_EG">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#F6F1E7; --card:#FFFDF8; --ink:#1B1A17; --ink-2:#57524A; --ink-3:#8B8478;
+    --gold:#A9814A; --gold-2:#D9BF88; --teal:#12333A; --line:rgba(27,26,23,.10);
+    --sh:0 6px 18px rgba(62,44,18,.07);
+  }
+  *{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    font-family:'Tajawal',system-ui,'Segoe UI',Tahoma,sans-serif;
+    background:var(--paper); color:var(--ink); line-height:1.7;
+    font-size:17px; -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:720px;margin:0 auto;padding:0 18px}
+
+  .head{
+    background:linear-gradient(180deg,#12333A 0%,#0E2A30 100%);
+    color:#fff; text-align:center; padding:40px 20px 34px;
+    border-bottom:2px solid rgba(201,162,39,.55);
+  }
+  .head .rule{width:46px;height:2px;background:var(--gold-2);margin:0 auto 18px;opacity:.85}
+  .head .name{font-family:'Amiri',serif;font-size:28px;font-weight:700;letter-spacing:.2px}
+  .head .role{font-size:14.5px;color:rgba(255,255,255,.70);margin-top:6px}
+  .head .intro{
+    max-width:480px;margin:20px auto 0;font-size:16.5px;line-height:1.95;
+    color:rgba(255,255,255,.90);
+  }
+
+  .cta{margin:26px 0 6px;text-align:center}
+  .btn{
+    display:inline-block;background:var(--teal);color:#fff;
+    border-radius:40px;padding:15px 40px;font-size:18px;font-weight:700;
+    box-shadow:0 8px 20px rgba(18,51,58,.22); border:1px solid rgba(217,191,136,.35);
+  }
+  .btn:active{transform:translateY(1px)}
+  .cta .size{display:block;font-size:13.5px;color:var(--ink-3);margin-top:10px}
+
+  .note{
+    background:var(--card);border:1px solid var(--line);border-radius:14px;
+    padding:16px 18px;margin:22px 0;box-shadow:var(--sh);font-size:15.5px;color:var(--ink-2);
+    line-height:1.95;
+  }
+  .note b{color:var(--ink);font-weight:700}
+
+  .sec{display:flex;align-items:center;gap:12px;margin:30px 0 14px}
+  .sec h2{font-family:'Amiri',serif;font-size:22px;font-weight:700;color:var(--teal);white-space:nowrap}
+  .sec i{flex:1;height:1px;background:linear-gradient(to left,rgba(169,129,74,.50),rgba(169,129,74,0))}
+
+  .item{
+    display:flex;gap:13px;align-items:flex-start;
+    background:var(--card);border:1px solid var(--line);border-radius:14px;
+    padding:14px 16px;margin-bottom:10px;box-shadow:var(--sh);
+  }
+  .item .mark{
+    width:44px;height:44px;flex:0 0 44px;border-radius:10px;
+    background:linear-gradient(160deg,#173F47 0%,#0E2A30 100%);
+    color:var(--gold-2);display:flex;align-items:center;justify-content:center;
+    font-family:'Amiri',serif;font-size:15px;border:1px solid rgba(217,191,136,.35);
+  }
+  .item .mark.paper{background:#fff;color:var(--teal);border:1px solid rgba(18,51,58,.18)}
+  .item h3{font-size:16.5px;font-weight:700;line-height:1.5}
+  .item p{font-size:14px;color:var(--ink-3);margin-top:2px}
+
+  .foot{
+    text-align:center;margin:34px 0 40px;padding-top:22px;
+    border-top:1px solid var(--line);font-size:14px;color:var(--ink-3);
+  }
+  .foot a{color:var(--gold);display:inline-block;margin:0 8px}
+</style>
+</head>
+<body>
+
+<div class="head">
+  <div class="rule"></div>
+  <div class="name">مكتبة حسين أيمن محمد</div>
+  <div class="role">أ. حسين أيمن محمد — أخصائي نفسي إكلينكي</div>
+  <div class="intro">
+    كتبي كلها في تطبيق واحد على الموبايل: تسمعها وتقراها من غير إنترنت، والملفات بتتحمل مرة واحدة بس وتفضل على جهازك.
+  </div>
+</div>
+
+<div class="wrap">
+
+  <div class="cta">
+    <a class="btn" href="app.apk" download>نزّل التطبيق</a>
+    <span class="size">أندرويد · نص ميجا · نسخة ١.١</span>
+  </div>
+
+  <div class="note">
+    التطبيق صغير عشان ياخد مكان قليل على الموبايل. أول ما تفتح كتاب أو تسمع فصل، بيتحمّل جوّاه مرة واحدة ويفضل محفوظ، وبعد كده بيشتغل من غير نت خالص.
+    وفي زرار <b>«نزّل الكل»</b> لو عايز تنزّل المكتبة كلها مرة واحدة (حوالي ٧٢ ميجا).
+    لو النت قطع وإنت بتحمّل، التطبيق بيقولك، وتقدر تكمّل من مكانك.
+  </div>
+
+  <div class="sec"><h2>الكتب الصوتية</h2><i></i></div>
+
+  <div class="item">
+    <div class="mark">صوت</div>
+    <div><h3>كتبي التلاتة مسموعة</h3><p>«كيف تنمي عقلك من منظور نفسي» ٣٠ فصل · «خواطر ورسائل نفسية» ١٦ فصل · «دراسة حول ظاهرة الطلاق» ١٥ فصل — بصوت مصري واضح، مع حفظ مكانك في كل فصل.</p></div>
+  </div>
+
+  <div class="item">
+    <div class="mark">صوت</div>
+    <div><h3>شرح كتاب اضطرابات الأطفال والمراهقين</h3><p>سبع محاضرات فصل فصل، ومعاها محاضرة ملخص للمنهج كله.</p></div>
+  </div>
+
+  <div class="sec"><h2>الكتب المقروءة</h2><i></i></div>
+
+  <div class="item">
+    <div class="mark paper">اقرا</div>
+    <div><h3>كتبي التلاتة</h3><p>صفحة صفحة زي المطبوع، وتكبّر بإيدك.</p></div>
+  </div>
+
+  <div class="item">
+    <div class="mark paper">اقرا</div>
+    <div><h3>كتاب د. عبدالله عسكر — الاضطرابات النفسية للأطفال والمراهقين</h3><p>١٤٠ صفحة، بفهرس فصول يوديك للفصل على طول.</p></div>
+  </div>
+
+  <div class="item">
+    <div class="mark paper">اقرا</div>
+    <div><h3>ملخص اضطرابات الأطفال والمراهقين</h3><p>٤٦ درس في ستة فصول، مكتوب ومقروء من الموبايل من غير أي تحميل.</p></div>
+  </div>
+
+  <div class="foot">
+    أ. حسين أيمن محمد · أخصائي نفسي إكلينكي · ٢٠٢٦<br>
+    <a href="https://wa.me/201159820489">واتساب 0115 982 0489</a>
+    <a href="https://www.youtube.com/@husseinaymanmohamed9601">يوتيوب</a>
+  </div>
+
+</div>
+</body>
+</html>
